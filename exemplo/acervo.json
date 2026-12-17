@@ -1,0 +1,77 @@
+{
+  "slots": 5,
+  "objects": [
+    {
+      "title": "Portrait of the Archivist",
+      "period": "19th century",
+      "theme": "portrait",
+      "condition": 88,
+      "rarity": 92,
+      "loanable": true
+    },
+    {
+      "title": "Harbor at Dawn",
+      "period": "19th century",
+      "theme": "landscape",
+      "condition": 76,
+      "rarity": 70,
+      "loanable": true
+    },
+    {
+      "title": "Bronze Cartographer",
+      "period": "early 20th century",
+      "theme": "sculpture",
+      "condition": 95,
+      "rarity": 84,
+      "loanable": false
+    },
+    {
+      "title": "Illuminated Tide Tables",
+      "period": "18th century",
+      "theme": "manuscript",
+      "condition": 64,
+      "rarity": 97,
+      "loanable": true
+    },
+    {
+      "title": "Silver Gelatin Street",
+      "period": "mid 20th century",
+      "theme": "photography",
+      "condition": 91,
+      "rarity": 58,
+      "loanable": true
+    },
+    {
+      "title": "Glazed River Vase",
+      "period": "18th century",
+      "theme": "ceramics",
+      "condition": 82,
+      "rarity": 66,
+      "loanable": true
+    },
+    {
+      "title": "Second Harbor Study",
+      "period": "19th century",
+      "theme": "landscape",
+      "condition": 90,
+      "rarity": 72,
+      "loanable": true
+    },
+    {
+      "title": "Fragile Silk Banner",
+      "period": "early 20th century",
+      "theme": "textile",
+      "condition": 28,
+      "rarity": 99,
+      "loanable": false
+    },
+    {
+      "title": "Studio Self-Portrait",
+      "period": "mid 20th century",
+      "theme": "portrait",
+      "condition": 85,
+      "rarity": 61,
+      "loanable": true
+    }
+  ]
+}
